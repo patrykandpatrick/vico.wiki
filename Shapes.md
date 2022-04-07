@@ -1,4 +1,3 @@
-# Shapes
 [Shapes](../../vico/blob/master/vico/core/src/main/java/com/patrykandpatryk/vico/core/component/shape/Shape.kt) define an appearance of [ShapeComponent](../../vico/blob/master/vico/core/src/main/java/com/patrykandpatryk/vico/core/component/shape/ShapeComponent.kt).
 
 Most of predefined `Shape` implementations are accessible with `Shapes` object.

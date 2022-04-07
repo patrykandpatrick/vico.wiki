@@ -6,4 +6,4 @@ The wiki is currently under construction.
 1. Line Chart
 1. Customization
    1. Components
-   1. Shapes
+   1. [Shapes](../Shapes)

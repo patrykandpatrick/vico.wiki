@@ -1,3 +1,7 @@
+This document outlines how to customize charts via Jetpack Compose.
+
+## `ProvideChartStyle`
+
 The easiest way to customize the appearance of charts in Jetpack Compose is to provide a custom `ChartStyle`
 implementation via `ProvideChartStyle`. This enables you to customize the colors, dimensions,
 typography, and more. All charts and their components use the style provided by `ProvideChartStyle`
@@ -24,3 +28,15 @@ ProvideChartStyle(chartStyle = m3ChartStyle()) {
     ...
 }
 ```
+
+## `ChartStyle` fields
+
+A `ChartStyle` instance comprises these fields:
+
+| Field | Description |
+| --- | --- |
+| `axis` | The appearance of chart axes (an `Axis` instance). |
+| `columnChart` | The appearance of column charts (a `ColumnChart` instance). |
+| `lineChart` | The appearance of line charts (a `LineChart` instance). |
+| `marker` | The appearance of chart markers (a `Marker` instance). |
+| `elevationOverlayColor` | The color used for elevation overlays. |

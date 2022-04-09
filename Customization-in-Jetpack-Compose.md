@@ -33,10 +33,10 @@ ProvideChartStyle(chartStyle = m3ChartStyle()) {
 
 A `ChartStyle` instance comprises these fields:
 
-| Field | Description |
-| --- | --- |
-| `axis` | The appearance of chart axes (an `Axis` instance). |
-| `columnChart` | The appearance of column charts (a `ColumnChart` instance). |
-| `lineChart` | The appearance of line charts (a `LineChart` instance). |
-| `marker` | The appearance of chart markers (a `Marker` instance). |
-| `elevationOverlayColor` | The color used for elevation overlays. |
+| Field | Description | Notes |
+| --- | --- | --- |
+| `axis` | The appearance of chart axes (a `ChartStyle.Axis` instance). | See [the `ChartStyle.Axis` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-axis/) for details on its fields. |
+| `columnChart` | The appearance of column charts (a `ChartStyle.ColumnChart` instance). | See [the `ChartStyle.ColumnChart` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-column-chart/) for details on its fields. |
+| `lineChart` | The appearance of line charts (a `ChartStyle.LineChart` instance). | See [the `ChartStyle.LineChart` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-line-chart/) for details on its fields. |
+| `marker` | The appearance of chart markers (a `ChartStyle.Marker` instance). | See [the `ChartStyle.Marker` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-marker/) for details on its fields. |
+| `elevationOverlayColor` | The color used for elevation overlays. | |

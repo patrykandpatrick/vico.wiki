@@ -4,7 +4,8 @@ chart style and override it if needed. You can do this by using `ProvideChartSty
 
 ## `ProvideChartStyle`
 
-`ProvideChartStyle` is similar to `MaterialTheme` from `compose.material` and `compose.material3`. It can be used as follows:
+`ProvideChartStyle` is similar to `MaterialTheme` from `compose.material` and `compose.material3`. It can be used as follows. To access
+the provided value, use `currentChartStyle`.
 
 ```kt
 ProvideChartStyle(chartStyle = ChartStyle(...)) {

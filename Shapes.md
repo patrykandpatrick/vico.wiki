@@ -50,3 +50,27 @@ Shapes.cutCornerShape(topRightPercent = 100, bottomLeftPercent = 15)
 ```
 
 ![CutCorner Shape with custom corner radius](https://github.com/patrykandpatryk/vico/blob/78b59ffe029fd01887183bfe494f1367e6c0cb56/images/shapes/cut_corner_shape_custom_1.png)
+
+## Drawable Shape
+
+`Drawable`s can be converted to `Shape`s.  
+The built-in converting function can:
+1. Keep the `Drawable`’s aspect ratio to prevent it from being stretched.
+1. Apply a tint equal to a parent `ShapeComponent`’s color.
+1. User another `Shape` to fill a remaining space if `Drawable` can’t fill all of the available space.
+
+```kotlin
+Shapes.drawableShape(
+    drawable = getDrawable(id = R.drawable.ic_baseline_android_24),
+    keepAspectRatio = true,
+    otherShape = Shapes.pillShape,
+)
+```
+![Horizontal drawable shape](https://github.com/patrykandpatryk/vico/blob/bc096d0a6266757a2b74fe990e632d22dc7609d2/images/shapes/drawable_shape_horizontal.png)
+![Vertical drawable shape](https://github.com/patrykandpatryk/vico/blob/bc096d0a6266757a2b74fe990e632d22dc7609d2/images/shapes/drawable_shape_vertical.png)
+---
+```kotlin
+Shapes.drawableShape(getDrawable(id = R.drawable.ic_baseline_android_24))
+```
+![Stretched drawable shape](https://github.com/patrykandpatryk/vico/blob/bc096d0a6266757a2b74fe990e632d22dc7609d2/images/shapes/drawable_shape_stretched.png)
+

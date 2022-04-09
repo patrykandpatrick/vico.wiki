@@ -57,7 +57,7 @@ Shapes.cutCornerShape(topRightPercent = 100, bottomLeftPercent = 15)
 The built-in converting function can:
 1. Keep the `Drawable`’s aspect ratio to prevent it from being stretched.
 1. Apply a tint equal to a parent `ShapeComponent`’s color.
-1. User another `Shape` to fill a remaining space if `Drawable` can’t fill all of the available space.
+1. Use another `Shape` to fill a remaining space if `Drawable` can’t fill all of the available space.
 
 ```kotlin
 Shapes.drawableShape(

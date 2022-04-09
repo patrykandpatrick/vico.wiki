@@ -20,7 +20,7 @@ ProvideChartStyle(chartStyle = ChartStyle(...)) {
 ## `m2ChartStyle` & `m3ChartStyle`
 
 If you use `compose.material` or `compose.material3` in your app, you can use the `m2ChartStyle`
-(`compose-m2` artifact) or `m3ChartStyle` (`compose-m3` artifact) function to create a `ChartStyle`
+(`compose-m2` artifact) or `m3ChartStyle` (`compose-m3` artifact) function to create a baseline `ChartStyle`
 implementation that uses the colors from your app’s Material Theme:
 
 ```kt
@@ -29,7 +29,7 @@ ProvideChartStyle(chartStyle = m3ChartStyle()) {
 }
 ```
 
-## `ChartStyle` fields
+## `ChartStyle`
 
 A `ChartStyle` instance comprises these fields:
 

@@ -1,6 +1,6 @@
 [Shapes](../../vico/blob/master/vico/core/src/main/java/com/patrykandpatryk/vico/core/component/shape/Shape.kt) define an appearance of [ShapeComponent](../../vico/blob/master/vico/core/src/main/java/com/patrykandpatryk/vico/core/component/shape/ShapeComponent.kt).
 
-Most of predefined `Shape` implementations are accessible with `Shapes` object.
+Most of predefined `Shape` implementations are accessible via the `Shapes` object.
 
 ## Rectangle Shape
 The simplest type of the `Shape`, which displays a rectangle with sharp edges.

@@ -1,21 +1,19 @@
-This document outlines how to customize charts via Jetpack Compose.
+Vico allows for each chart to be customized individually. For example, the `lineChart` function has
+parameters for the line thickness, the line color, and so on. However, we recommend you create a common
+chart style and override it if needed. You can do this by using `ProvideChartStyle`.
 
 ## `ProvideChartStyle`
 
-The easiest way to customize the appearance of charts in Jetpack Compose is to provide a custom `ChartStyle`
-implementation via `ProvideChartStyle`. This enables you to customize the colors, dimensions,
-typography, and more. All charts and their components use the style provided by `ProvideChartStyle`
-by default, but you can customize each chart individually if needed. For example, the `lineChart`
-function allows you to specify the line thickness, the line color, and so on. The default values
-for these parameters are `currentChartStyle.lineChart.lineThickness` and
-`currentChartStyle.lineChart.lineColor`. `ProvideChartStyle` is similar to `MaterialTheme` from
-`compose.material` and `compose.material3`. It can be used as follows:
+`ProvideChartStyle` is similar to `MaterialTheme` from `compose.material` and `compose.material3`. It can be used as follows:
 
 ```kt
 ProvideChartStyle(chartStyle = ChartStyle(...)) {
    ...
 }
 ```
+
+Functions such as `lineChart` use the values provided via `ProvideChartStyle` as the defaults for their parameters.
+For example, the default value for the `lineThickness` parameter of `lineChart` is `currentChartStyle.lineChart.lineThickness`.
 
 ## `m2ChartStyle` & `m3ChartStyle`
 

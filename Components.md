@@ -1,4 +1,4 @@
-`Component` is a basic building block of nearly every part of Vico. It is used to draw content (e.g. a shape) in a given rectangle.
+`Component` is a basic building block of nearly every part of Vico. It is used to draw content (e.g., a shape) in a given rectangle.
 
 ## `ShapeComponent`
 A subclass of `Component` that draws a [`Shape`](../wiki/Shapes). The `Shape` can have a specific solid color, a stroke, or [`DynamicShader`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape.shader/-dynamic-shader/?query=fun%20interface%20DynamicShader). For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape/-shape-component/-shape-component).

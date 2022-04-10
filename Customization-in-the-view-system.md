@@ -46,7 +46,24 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `ComponentStyle`
 
+| Name | Description | Type |
+| --- | --- | --- |
+| `color` | The background color. | A color. |
+| `shapeStyle` | The shape style. | A [`Shape`](#shape) attribute set. |
+| `strokeColor` | The stroke color. | A color. |
+| `strokeWidth` | The stroke width. | A dimension. |
+| `overlayingComponentStyle` | | |
+| `overlayingComponentPadding` | | |
+
 ### `ColumnChartStyle`
+
+| Name | Description | Type |
+| --- | --- | --- |
+| `column1Style` | The style for columns whose index in a segment is 3*k* (*k* ∈ *N*). | |
+| `column2Style` | The style for columns whose index in a segment is 1 + 3*k* (*k* ∈ *N*). | |
+| `column3Style` | The style for columns whose index in a segment is 2 + 3*k* (*k* ∈ *N*). | |
+| `columnOuterSpacing` | The spacing between the columns contained in chart segments. | A dimension. |
+| `columnInnerSpacing` | The horizontal padding between the edges of chart segments and the columns they contain. | A dimension. |
 
 ### `LabelStyle`
 

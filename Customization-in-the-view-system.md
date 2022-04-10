@@ -95,4 +95,12 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `LineComponentStyle`
 
+| Name | Description | Type |
+| --- | --- | --- |
+| `color` | The background color. | A color. |
+| `thickness` | The line thickness. | A dimension. |
+| `shapeStyle` | The shape of the line. | A [`Shape`](#shape) attribute set. |
+| `strokeColor` | The stroke color. | A color. |
+| `strokeWidth` | The stroke width. | A dimension. |
+
 ### `Shape`

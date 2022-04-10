@@ -52,6 +52,17 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `LineChartStyle`
 
+| Name | Description | Type |
+| --- | --- | --- |
+| `color` | The line color. | A color. |
+| `gradientTopColor` | The top color of the vertical background gradient. | A color. |
+| `gradientBottomColor` | The bottom color of the vertical background gradient. | A color. |
+| `pointSize` | The point size. | A dimension. |
+| `spacing` | The point spacing. | A dimension. |
+| `lineThickness` | The thickness of the line. | A dimension. |
+| `pointStyle` | The style of points. | A [`ComponentStyle`](#componentstyle) attribute set. |
+| `cubicStrength` | The strength of the cubic bezier curve between each key point on the line. | A fraction. |
+
 ### `LineComponentStyle`
 
 ### `Shape`

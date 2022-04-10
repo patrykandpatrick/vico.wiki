@@ -59,9 +59,9 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 | Name | Description | Type |
 | --- | --- | --- |
-| `column1Style` | The style for columns whose index in a segment is 3*k* (*k* ∈ *N*). | |
-| `column2Style` | The style for columns whose index in a segment is 1 + 3*k* (*k* ∈ *N*). | |
-| `column3Style` | The style for columns whose index in a segment is 2 + 3*k* (*k* ∈ *N*). | |
+| `column1Style` | The style for columns whose index in a segment is 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
+| `column2Style` | The style for columns whose index in a segment is 1 + 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
+| `column3Style` | The style for columns whose index in a segment is 2 + 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
 | `columnOuterSpacing` | The spacing between the columns contained in chart segments. | A dimension. |
 | `columnInnerSpacing` | The horizontal padding between the edges of chart segments and the columns they contain. | A dimension. |
 
@@ -72,13 +72,13 @@ In the view system, charts can be customized via XML attributes. You can make mo
 | `labelColor` | The text color. | A color. |
 | `labelRotation` | The number of degrees by which the label is rotated. | An integer. |
 | `backgroundStyle` | The background for the label. | A [`ComponentStyle`](#componentstyle) attribute set. |
-| `padding` | The padding for each edge of the label. | A dimension. |
-| `padding*` | The padding for a specific edge or edge pair of the label. | A dimension. |
-| `fontFamily` | The font family. | |
-| `textFontWeight` | The font weight. | |
-| `fontStyle` | The font style. | |
-| `textSize` | The text size. | A dimension. |
-| `ellipsize` | The text truncation behavior. | |
+| `android:padding` | The padding for each edge of the label. | A dimension. |
+| `android:padding*` | The padding for a specific edge or edge pair of the label. | A dimension. |
+| `android:fontFamily` | The font family. | `sans-serif`, `sans-serif-*`, or an `@font` reference. |
+| `android:textFontWeight` | The font weight. | An integer between 100 and 900. |
+| `android:fontStyle` | The font style. | `normal` or `italic`. |
+| `android:textSize` | The text size. | A dimension. |
+| `android:ellipsize` | The text truncation behavior. | `start`, `end`, `middle`, `none`, or `marquee`. |
 
 ### `LineChartStyle`
 

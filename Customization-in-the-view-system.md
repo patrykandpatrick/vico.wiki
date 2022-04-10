@@ -52,8 +52,8 @@ In the view system, charts can be customized via XML attributes. You can make mo
 | `shapeStyle` | The shape style. | A [`Shape`](#shape) attribute set. |
 | `strokeColor` | The stroke color. | A color. |
 | `strokeWidth` | The stroke width. | A dimension. |
-| `overlayingComponentStyle` | | |
-| `overlayingComponentPadding` | | |
+| `overlayingComponentStyle` | A component with which to overlay this component. | A [`ComponentStyle`](#componentstyle) attribute set. |
+| `overlayingComponentPadding` | The padding between this component and the component with which it is overlaid. | A dimension. |
 
 ### `ColumnChartStyle`
 

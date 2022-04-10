@@ -1,0 +1,1 @@
+In the view system, charts can be customized via XML attributes. You can make more advanced changes programmatically.

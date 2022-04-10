@@ -67,6 +67,19 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `LabelStyle`
 
+| Name | Description | Type |
+| --- | --- | --- |
+| `labelColor` | The text color. | A color. |
+| `labelRotation` | The number of degrees by which the label is rotated. | An integer. |
+| `backgroundStyle` | The background for the label. | A [`ComponentStyle`](#componentstyle) attribute set. |
+| `padding` | The padding for each edge of the label. | A dimension. |
+| `padding*` | The padding for a specific edge or edge pair of the label. | A dimension. |
+| `fontFamily` | The font family. | |
+| `textFontWeight` | The font weight. | |
+| `fontStyle` | The font style. | |
+| `textSize` | The text size. | A dimension. |
+| `ellipsize` | The text truncation behavior. | |
+
 ### `LineChartStyle`
 
 | Name | Description | Type |

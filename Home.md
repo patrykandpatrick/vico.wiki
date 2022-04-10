@@ -5,6 +5,7 @@ The wiki is currently under construction.
 1. Column Chart
 1. Line Chart
 1. Customization
+   1. [Customization in the view system](../wiki/Customization-in-the-view-system)
    1. [Customization in Jetpack Compose](../wiki/Customization-in-Jetpack-Compose)
    1. Components
    1. [Shapes](../wiki/Shapes)

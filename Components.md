@@ -10,7 +10,8 @@ A subclass of `Component` that draws a [`Shape`](../wiki/Shapes). The `Shape` ca
 <code>ShapeComponent</code> used in <a href="https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart.decoration/-threshold-line/"><code>ThresholdLine</code></a>.
 </p>
 
-The following `ShapeComponent` can be created as follows.
+The above `ShapeComponent` can be created as follows.
+
 ```kotlin
 ShapeComponent(
     color = Color.BLACK,
@@ -34,7 +35,8 @@ It is used e.g. for drawing columns in [`ColumnChart`](https://vico.patrykandpat
 <code>LineComponent</code> used in <code>ColumnChart</code>.
 </p>
 
-The following `LineComponent` can be created as follows.
+The above `LineComponent` can be created as follows.
+
 ```kotlin
 LineComponent(
     color = Color.BLACK,

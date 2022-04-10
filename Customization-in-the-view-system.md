@@ -15,7 +15,19 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `ChartView` attributes
 
+`ChartView` has all the attributes of `BaseChartView`, plus the following.
+
+| Name | Description | Value |
+| --- | --- | --- |
+| `chart` | The chart type. | `column`, `stackedColumn`, or `line`. |
+
 ### `ComposedChartView` attributes
+
+`ComposedChartView` has all the attributes of `BaseChartView`, plus the following.
+
+| Name | Description | Value |
+| --- | --- | --- |
+| `charts` | The chart types. | Any combination of `column`, `stackedColumn`, and `line` (e.g., `column\|line`). |
 
 ## Attribute sets
 

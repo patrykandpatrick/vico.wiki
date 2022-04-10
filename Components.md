@@ -44,3 +44,8 @@ LineComponent(
     ),
 )
 ```
+
+## `TextComponent`
+
+`TextComponent` renders text on Android’s `Canvas`. It is used for elements such as axis labels. `TextComponent` supports automatic
+line breaks, rotation, backgrounds, margins, padding, and more. For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.text/-text-component/?query=open%20class%20TextComponent%20:%20Padding,%20Margins).

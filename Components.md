@@ -1,7 +1,8 @@
 `Component` is a basic building block of nearly every part of Vico. It is used to draw content (e.g., a shape) in a given rectangle.
 
 ## `ShapeComponent`
-A subclass of `Component` that draws a [`Shape`](../wiki/Shapes). The `Shape` can have a specific solid color, a stroke, or [`DynamicShader`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape.shader/-dynamic-shader/?query=fun%20interface%20DynamicShader). For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape/-shape-component/-shape-component).
+
+`ShapeComponent` is a subclass of `Component` that draws a [`Shape`](../wiki/Shapes). The `Shape` can have a specific solid color, a stroke, or [`DynamicShader`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape.shader/-dynamic-shader/?query=fun%20interface%20DynamicShader). For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape/-shape-component/-shape-component).
 
 <p align = "center">
 <img src = "https://user-images.githubusercontent.com/14221573/162613553-8e2bb8ae-dbe5-4d99-bebc-cf6cd0c66fe4.png">
@@ -25,7 +26,7 @@ ShapeComponent(
 ```
 
 ## `LineComponent`
-An extension of `ShapeComponent` that allows specifying a fixed thickness of the drawn line.
+`LineComponent` is an extension of `ShapeComponent` that allows specifying a fixed thickness of the drawn line.
 It is used e.g. for drawing columns in [`ColumnChart`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-column-chart/), or axes lines, ticks, and guidelines in [`Axis`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.axis/-axis/).
 
 <p align = "center">

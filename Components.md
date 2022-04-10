@@ -22,3 +22,25 @@ ShapeComponent(
     strokeColor = Color.BLACK,
 )
 ```
+
+## `LineComponent`
+An extension of `ShapeComponent` that allows specifying a fixed thickness of the drawn line.
+It is used e.g. for drawing columns in [`ColumnChart`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-column-chart/), or axes lines, ticks, and guidelines in [`Axis`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.axis/-axis/).
+
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162616268-1d7e399f-654e-44f3-b07c-c11e6b733a1c.png">
+</p>
+<p align = "center">
+<code>LineComponent</code> used in <code>ColumnChart</code>.
+</p>
+
+The following `LineComponent` can be created as follows.
+```kotlin
+LineComponent(
+    color = Color.BLACK,
+    thicknessDp = 8f,
+    shape = Shapes.roundedCornerShape(
+        allPercent = 40,
+    ),
+)
+```

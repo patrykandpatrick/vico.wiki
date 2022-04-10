@@ -33,7 +33,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `Axis`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `axisLineStyle` | The style of the axis line. | A [`LineComponentStyle`](#linecomponentstyle) attribute set. |
 | `axisGuidelineStyle` | The style of axis guidelines. | A [`LineComponentStyle`](#linecomponentstyle) attribute set. |
@@ -46,7 +46,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `ComponentStyle`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `color` | The background color. | A color. |
 | `shapeStyle` | The shape style. | A [`Shape`](#shape) attribute set. |
@@ -57,7 +57,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `ColumnChartStyle`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `column1Style` | The style for columns whose index in a segment is 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
 | `column2Style` | The style for columns whose index in a segment is 1 + 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
@@ -67,7 +67,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `LabelStyle`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `labelColor` | The text color. | A color. |
 | `labelRotation` | The number of degrees by which the label is rotated. | An integer. |
@@ -82,7 +82,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `LineChartStyle`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `color` | The line color. | A color. |
 | `gradientTopColor` | The top color of the vertical background gradient. | A color. |
@@ -95,7 +95,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `LineComponentStyle`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `color` | The background color. | A color. |
 | `thickness` | The line thickness. | A dimension. |
@@ -105,7 +105,7 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `Shape`
 
-| Name | Description | Type |
+| Attribute | Description | Type |
 | --- | --- | --- |
 | `cornerSize` | The corner size. | A dimension or a fraction. |
 | `cornerTreatment` | The corner style. | `rounded` or `cut`. |

@@ -1,6 +1,6 @@
 Vico allows for each chart to be customized individually. For example, the `lineChart` function has
 parameters for the line thickness, the line color, and so on. However, we recommend you create a common
-chart style and override it if needed. You can do this by using `ProvideChartStyle`.
+chart style and override it if needed. You can do this as described below.
 
 ## `ProvideChartStyle`
 
@@ -32,10 +32,9 @@ ProvideChartStyle(chartStyle = m3ChartStyle()) {
 
 A `ChartStyle` instance comprises these fields:
 
-| Field | Description | Notes |
-| --- | --- | --- |
-| `axis` | The appearance of chart axes (a `ChartStyle.Axis` instance). | See [the `ChartStyle.Axis` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-axis/) for details on its fields. |
-| `columnChart` | The appearance of column charts (a `ChartStyle.ColumnChart` instance). | See [the `ChartStyle.ColumnChart` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-column-chart/) for details on its fields. |
-| `lineChart` | The appearance of line charts (a `ChartStyle.LineChart` instance). | See [the `ChartStyle.LineChart` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-line-chart/) for details on its fields. |
-| `marker` | The appearance of chart markers (a `ChartStyle.Marker` instance). | See [the `ChartStyle.Marker` documentation](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-marker/) for details on its fields. |
-| `elevationOverlayColor` | The color used for elevation overlays. | |
+| Field | Description |
+| --- | --- |
+| `axis` | The appearance of chart axes (a [`ChartStyle.Axis`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-axis/) instance). |
+| `columnChart` | The appearance of column charts (a [`ChartStyle.ColumnChart`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-column-chart/) instance). |
+| `lineChart` | The appearance of line charts (a [`ChartStyle.LineChart`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-line-chart/) instance). |
+| `marker` | The appearance of chart markers (a [`ChartStyle.Marker`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.style/-chart-style/-marker/) instance). |

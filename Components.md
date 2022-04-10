@@ -58,3 +58,16 @@ line breaks, rotation, backgrounds, margins, padding, and more. For all availabl
 <p align = "center">
 <code>TextComponent</code> used in left and bottom axes.
 </p>
+
+The above `TextComponent` can be created as follows:
+
+```kotlin
+buildTextComponent {
+    color = Color.BLACK
+    textSizeSp = 12f
+    typeface = Typeface.MONOSPACE
+    ellipsize = TextUtils.TruncateAt.END
+}
+```
+
+The `buildTextComponent` DSL is the quickest way to create a `TextComponent`, but you can also use [the `Builder` class](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.text/-text-component/-builder/?query=class%20Builder).

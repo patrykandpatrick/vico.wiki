@@ -104,3 +104,14 @@ In the view system, charts can be customized via XML attributes. You can make mo
 | `strokeWidth` | The stroke width. | A dimension. |
 
 ### `Shape`
+
+| Name | Description | Type |
+| --- | --- | --- |
+| `cornerSize` | The corner size. | A dimension or a fraction. |
+| `cornerTreatment` | The corner style. | `rounded` or `cut`. |
+| `topStartCornerSize` | The size of the top-start corner. | A dimension or a fraction. |
+| `topEndCornerSize` | The size of the top-end corner. | A dimension or a fraction. |
+| `bottomStartCornerSize` | The size of the bottom-start corner. | A dimension or a fraction. |
+| `bottomEndCornerSize` | The size of the bottom-end corner. | A dimension or a fraction. |
+| `dashLength` | The dash length (`0` for no dashes). | A dimension. |
+| `dashGapLength` | The dash gap length (`0` for no dashes). | A dimension. |

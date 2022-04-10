@@ -33,6 +33,14 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 ### `Axis`
 
+### `ComponentStyle`
+
 ### `ColumnChartStyle`
 
+### `LabelStyle`
+
 ### `LineChartStyle`
+
+### `LineComponentStyle`
+
+### `Shape`

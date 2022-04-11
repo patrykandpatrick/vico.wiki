@@ -2,12 +2,11 @@
 
 Vico offers three chart types:
 
-- _Line charts_ display data as a continuous line. You can adjust the line’s appearance, the strength of the bezier curve between key points,
-and more.
+- _Line charts_ display data as a continuous line.
 - _Column charts_ display data in the form of columns. It is possible to display multiple columns per chart segment, in which case they can be grouped (displayed next to each other) or stacked (placed on top of one another).
 - _Composed charts_ comprise two or more charts. The charts can be of the same type or of different types.
 
-You can create your own chart types by extending [`BaseChart`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart/-base-chart/?query=abstract%20class%20BaseChart%3Cin%20Model%20:%20ChartEntryModel%3E%20:%20Chart%3CModel%3E%20,%20BoundsAware).
+All chart types offer customization options, which are described later on in this wiki. You can create your own chart types by extending [`BaseChart`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart/-base-chart/?query=abstract%20class%20BaseChart%3Cin%20Model%20:%20ChartEntryModel%3E%20:%20Chart%3CModel%3E%20,%20BoundsAware).
 
 ## Setting the type of a chart
 

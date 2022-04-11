@@ -72,3 +72,11 @@ buildTextComponent {
 ```
 
 The `buildTextComponent` DSL is the quickest way to create a `TextComponent`, but you can also use [the `Builder` class](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.text/-text-component/-builder/?query=class%20Builder).
+
+## `OverlayingComponent`
+
+`OverlayingComponent` overlays one component with another one and allows for specifying the padding between the two components. This enables the creation of complex UI elements. For all parameters of `OverlayingComponent`, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component/-overlaying-component/?query=class%20OverlayingComponent(outer:%20Component,%20inner:%20Component,%20innerPaddingStartDp:%20Float,%20innerPaddingTopDp:%20Float,%20innerPaddingEndDp:%20Float,%20innerPaddingBottomDp:%20Float)%20:%20Component).
+
+## `DashedShape`
+
+`DashedShape` draws a dashed line along a path by interchangeably drawing a provided shape and leaving a gap. It is used for the default axis guidelines, among other things. For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape/-dashed-shape/?query=class%20DashedShape(shape:%20Shape,%20dashLengthDp:%20Float,%20gapLengthDp:%20Float,%20fitStrategy:%20DashedShape.FitStrategy)%20:%20Shape).

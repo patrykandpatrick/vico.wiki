@@ -8,8 +8,9 @@ The simplest type of the `Shape`, which displays a rectangle with sharp edges.
 ```kotlin
 Shapes.rectShape
 ```
-
-![Rectangle Shape](https://github.com/patrykandpatryk/vico/blob/0e00c1251388fa85f8cc597021cfedaf886b37e4/images/shapes/rect.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162823968-18f1f50a-6009-49f6-add9-8932eb46f771.png">
+</p>
 
 ## Pill Shape
 Displays a rectangle with all of its edges fully rounded.
@@ -18,7 +19,9 @@ Displays a rectangle with all of its edges fully rounded.
 Shapes.pillShape
 ```
 
-![Pill Shape](https://github.com/patrykandpatryk/vico/blob/0e00c1251388fa85f8cc597021cfedaf886b37e4/images/shapes/pill.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162823908-9ef23821-2c66-41f0-94e5-0edf9d50662e.png">
+</p>
 
 ## Rounded Corner Shape
 Displays a rectangle with its edges rounded by specified radius values.
@@ -26,14 +29,19 @@ Displays a rectangle with its edges rounded by specified radius values.
 ```kotlin
 Shapes.roundedCornerShape(allPercent = 25)
 ```
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162823775-53b2fcd4-0d5c-4f33-b1d4-f191a2525e2a.png">
+</p>
 
-![Rounded Corner Shape with 25% corner radius](https://github.com/patrykandpatryk/vico/blob/cd7c60f783a5469e783b5c8379cbe026cc83b987/images/shapes/rounded_corner_shape_25.png)
 ---
+
 ```kotlin
 Shapes.roundedCornerShape(topLeftPercent = 50, bottomRightPercent = 75)
 ```
 
-![Rounded Corner Shape with custom corner radius](https://user-images.githubusercontent.com/14221573/162266724-ef05bb8c-dff3-44be-87b3-cfcfe3cb5538.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162823700-3b620e8f-8f76-472b-a82c-48f071088426.png">
+</p>
 
 ## Cut Corner Shape
 
@@ -43,13 +51,18 @@ Displays a rectangle with its edges cut by specified radius values.
 Shapes.cutCornerShape(allPercent = 25)
 ```
 
-![Cut Corner Shape with 25% corner radius](https://github.com/patrykandpatryk/vico/blob/78b59ffe029fd01887183bfe494f1367e6c0cb56/images/shapes/cut_corner_shape_25.png)
----
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162823322-efe6ef56-4539-4337-86fb-9d18f44885d1.png">
+</p>
+
+----
 ```kotlin
 Shapes.cutCornerShape(topRightPercent = 100, bottomLeftPercent = 15)
 ```
 
-![CutCorner Shape with custom corner radius](https://github.com/patrykandpatryk/vico/blob/78b59ffe029fd01887183bfe494f1367e6c0cb56/images/shapes/cut_corner_shape_custom_1.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162823216-b59a0e39-c78d-4cda-9362-8803cd830fa4.png">
+</p>
 
 ## Drawable Shape
 
@@ -66,11 +79,34 @@ Shapes.drawableShape(
     otherShape = Shapes.pillShape,
 )
 ```
-![Horizontal drawable shape](https://github.com/patrykandpatryk/vico/blob/bc096d0a6266757a2b74fe990e632d22dc7609d2/images/shapes/drawable_shape_horizontal.png)
-![Vertical drawable shape](https://github.com/patrykandpatryk/vico/blob/bc096d0a6266757a2b74fe990e632d22dc7609d2/images/shapes/drawable_shape_vertical.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162821561-3073557a-218c-4790-9650-0018066b38c0.png">
+<img src = "https://user-images.githubusercontent.com/14221573/162821852-0e87c818-04a3-42b2-9400-510e6ef35bea.png">
+</p>
+
 ---
 ```kotlin
 Shapes.drawableShape(getDrawable(id = R.drawable.ic_baseline_android_24))
 ```
-![Stretched drawable shape](https://github.com/patrykandpatryk/vico/blob/bc096d0a6266757a2b74fe990e632d22dc7609d2/images/shapes/drawable_shape_stretched.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162820545-b7fee066-74eb-4b32-b122-b4a0c18f33e1.png">
+</p>
 
+## `DashedShape`
+
+`DashedShape` draws a dashed line along a path by interchangeably drawing a provided shape and leaving a gap. It is used for the default axis guidelines, among other things. For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape/-dashed-shape/?query=class%20DashedShape(shape:%20Shape,%20dashLengthDp:%20Float,%20gapLengthDp:%20Float,%20fitStrategy:%20DashedShape.FitStrategy)%20:%20Shape).
+
+```kotlin
+Shapes.dashedShape(
+    shape = Shapes.cutCornerShape(topRightPercent = 50, bottomLeftPercent = 50),
+    dashLength = 24.dp,
+    gapLength = 8.dp,
+)
+```
+
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162818620-a44602af-bfa2-4c7e-b536-b447d62b14f8.png">
+</p>
+<p align = "center">
+<code>DashedShape</code> using <code>CutCornerShape</code> as dashes.
+</p>

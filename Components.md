@@ -77,6 +77,19 @@ The `buildTextComponent` DSL is the quickest way to create a `TextComponent`, bu
 
 `OverlayingComponent` overlays one component with another one and allows for specifying the padding between the two components. This enables the creation of complex UI elements. For all parameters of `OverlayingComponent`, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component/-overlaying-component/?query=class%20OverlayingComponent(outer:%20Component,%20inner:%20Component,%20innerPaddingStartDp:%20Float,%20innerPaddingTopDp:%20Float,%20innerPaddingEndDp:%20Float,%20innerPaddingBottomDp:%20Float)%20:%20Component).
 
-## `DashedShape`
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162825629-89810adc-1848-444a-b97a-f5a035d5d2d7.png">
+</p>
 
-`DashedShape` draws a dashed line along a path by interchangeably drawing a provided shape and leaving a gap. It is used for the default axis guidelines, among other things. For all available parameters, [see the documentation](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.shape/-dashed-shape/?query=class%20DashedShape(shape:%20Shape,%20dashLengthDp:%20Float,%20gapLengthDp:%20Float,%20fitStrategy:%20DashedShape.FitStrategy)%20:%20Shape).
+The above `OverlayingComponent` can be created as follows:
+```kotlin
+OverlayingComponent(
+    outer = ShapeComponent(shape = pillShape, color = Color.BLACK.copyColor(alpha = 0.25f)),
+    innerPaddingAllDp = 10f,
+    inner = OverlayingComponent(
+        outer = ShapeComponent(shape = pillShape, color = Color.BLACK),
+        inner = ShapeComponent(shape = pillShape, color = Color.GRAY),
+        innerPaddingAllDp = 5f,
+    ),
+)
+```

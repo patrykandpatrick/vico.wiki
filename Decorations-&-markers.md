@@ -11,6 +11,59 @@ Decorations are drawn on top of charts and display an additional layer of data. 
 
 Threshold lines are horizontal lines or boxes that highlight a specific value or range of values. You can use them to mark averages, target values, and so on. To create a threshold line, use the `ThresholdLine` class. It has two constructors: one for a threshold line highlighting a single value, and another one for a threshold line highlighting a range of values.
 
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/162613553-8e2bb8ae-dbe5-4d99-bebc-cf6cd0c66fe4.png">
+</p>
+
+The above `ThresholdLine` can be created as follows.
+
+```kotlin
+ThresholdLine(
+    thresholdRange = 2f..3f,
+    lineComponent = ShapeComponent(
+        color = Color.BLACK,
+        dynamicShader = ComponentShader(
+            ShapeComponent(shape = Shapes.pillShape, color = Color.DKGRAY),
+            componentSizeDp = 4f,
+        ),
+        strokeWidthDp = 2f,
+    ),
+    labelComponent = textComponent(Color.Black).setPadding(horizontal = 8f),
+)
+```
+---
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/14221573/163044479-6a45dc83-382d-4b8f-922a-25e2a9cb4a86.png">
+</p>
+
+The above `ThresholdLine` can be created as follows.
+
+```kotlin
+ThresholdLine(
+    thresholdValue = 2.5f,
+    lineComponent = ShapeComponent(
+        color = Color.BLACK,
+        shape = Shapes.roundedCornerShape(bottomLeftPercent = 100)
+    ),
+    labelComponent = buildTextComponent {
+    color = Color.WHITE
+    background = ShapeComponent(
+        shape = CorneredShape(
+            topLeft = Corner.Relative(
+                percentage = 25,
+                cornerTreatment = RoundedCornerTreatment,
+            ),
+            topRight = Corner.Relative(
+                percentage = 50,
+                cornerTreatment = CutCornerTreatment,
+            ),
+        ),
+        color = Color.BLACK,
+    }.setPadding(horizontal = 8f),
+    minimumLineThicknessDp = 2f,
+)
+```
+
 ## Markers
 
 Markers highlight the _y_ value corresponding to a specific value on the x-axis. They can be shown when a chart is touched, or you can make them persistent. To create a marker, use the `MarkerComponent` class or create your own implementation of the `Marker` interface. A marker can be added to a chart as follows:

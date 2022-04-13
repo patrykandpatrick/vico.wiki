@@ -2,67 +2,63 @@ In addition to customizing charts, you can add decorations and markers to them.
 
 ## Decorations
 
-Decorations are drawn on top of charts and display an additional layer of data. They can be added to a chart as follows:
+Decorations display an additional layer of data. They can be added to a chart as follows:
 
 - In Jetpack Compose, use the `decorations` parameter of [`columnChart`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.chart.column/column-chart) and [`lineChart`](https://vico.patrykandpatryk.com/vico/compose/com.patrykandpatryk.vico.compose.chart.line/line-chart).
 - In the view system, use the `addDecoration`, `addDecorations`, `setDecorations`, `removeDecoration`, and `removeDecorations` functions. These are accessible via the `chart` field of [`BaseChartView`](https://vico.patrykandpatryk.com/vico/view/com.patrykandpatryk.vico.view.chart/-base-chart-view/) (which is extended by [`ChartView`](https://vico.patrykandpatryk.com/vico/view/com.patrykandpatryk.vico.view.chart/-chart-view/) and [`ComposedChartView`](https://vico.patrykandpatryk.com/vico/view/com.patrykandpatryk.vico.view.chart/-composed-chart-view/)).
 
 ### Threshold lines
 
-Threshold lines are horizontal lines or boxes that highlight a specific value or range of values. You can use them to mark averages, target values, and so on. To create a threshold line, use the [`ThresholdLine`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart.decoration/-threshold-line/) class. It has two constructors: one for a threshold line highlighting a single value, and another one for a threshold line highlighting a range of values.
+Threshold lines are horizontal lines or boxes that highlight a specific value or range of values. You can use them to mark averages, target values, and so on. To create a threshold line, use the [`ThresholdLine`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart.decoration/-threshold-line/) class. It has two constructors: one for a threshold line highlighting a single value, and another one for a threshold line highlighting a range of values. Some examples:
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/14221573/162613553-8e2bb8ae-dbe5-4d99-bebc-cf6cd0c66fe4.png">
-</p>
+- a threshold line highlighting a range
 
-The above `ThresholdLine` can be created as follows.
-
-```kotlin
-ThresholdLine(
-    thresholdRange = 2f..3f,
-    lineComponent = ShapeComponent(
-        color = Color.BLACK,
-        dynamicShader = ComponentShader(
-            ShapeComponent(shape = Shapes.pillShape, color = Color.DKGRAY),
-            componentSizeDp = 4f,
-        ),
-        strokeWidthDp = 2f,
-    ),
-    labelComponent = textComponent(Color.Black).setPadding(horizontal = 8f),
-)
-```
----
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/14221573/163044479-6a45dc83-382d-4b8f-922a-25e2a9cb4a86.png">
-</p>
-
-The above `ThresholdLine` can be created as follows.
-
-```kotlin
-ThresholdLine(
-    thresholdValue = 2.5f,
-    lineComponent = ShapeComponent(
-        color = Color.BLACK,
-        shape = Shapes.roundedCornerShape(bottomLeftPercent = 100)
-    ),
-    labelComponent = buildTextComponent {
-    color = Color.WHITE
-    background = ShapeComponent(
-        shape = CorneredShape(
-            topLeft = Corner.Relative(
-                percentage = 25,
-                cornerTreatment = RoundedCornerTreatment,
+    ```kotlin
+    ThresholdLine(
+        thresholdRange = 2f..3f,
+        lineComponent = ShapeComponent(
+            color = Color.BLACK,
+            dynamicShader = ComponentShader(
+                ShapeComponent(shape = Shapes.pillShape, color = Color.DKGRAY),
+                componentSizeDp = 4f,
             ),
-            topRight = Corner.Relative(
-                percentage = 50,
-                cornerTreatment = CutCornerTreatment,
-            ),
+            strokeWidthDp = 2f,
         ),
-        color = Color.BLACK,
-    }.setPadding(horizontal = 8f),
-    minimumLineThicknessDp = 2f,
-)
-```
+        labelComponent = textComponent(Color.Black).setPadding(horizontal = 8f),
+    )
+    ```
+
+    ![](https://user-images.githubusercontent.com/14221573/162613553-8e2bb8ae-dbe5-4d99-bebc-cf6cd0c66fe4.png)
+
+- a threshold line highlighting a single value
+
+    ```kotlin
+    ThresholdLine(
+        thresholdValue = 2.5f,
+        lineComponent = ShapeComponent(
+            color = Color.BLACK,
+            shape = Shapes.roundedCornerShape(bottomLeftPercent = 100)
+        ),
+        labelComponent = buildTextComponent {
+        color = Color.WHITE
+        background = ShapeComponent(
+            shape = CorneredShape(
+                topLeft = Corner.Relative(
+                    percentage = 25,
+                    cornerTreatment = RoundedCornerTreatment,
+                ),
+                topRight = Corner.Relative(
+                    percentage = 50,
+                    cornerTreatment = CutCornerTreatment,
+                ),
+            ),
+            color = Color.BLACK,
+        }.setPadding(horizontal = 8f),
+        minimumLineThicknessDp = 2f,
+    )
+    ```
+
+    ![](https://user-images.githubusercontent.com/14221573/163044479-6a45dc83-382d-4b8f-922a-25e2a9cb4a86.png)
 
 ## Markers
 

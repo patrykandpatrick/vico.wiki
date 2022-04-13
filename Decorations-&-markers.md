@@ -70,3 +70,53 @@ Markers highlight the _y_ value corresponding to a specific value on the x-axis.
 - In the view system, use use the `marker` field of `BaseChartView` to add a marker displayed when a chart is touched, and use the `addPersistentMarker`, `setPersistentMarkers`, and `removePersistentMarker` functions to add and remove persistent markers. These functions are accessible via the `chart` field of `BaseChartView` (which is extended by `ChartView` and `ComposedChartView`).
 
 See [`getMarker` in the sample app](https://github.com/patrykandpatryk/vico/blob/master/sample/src/main/java/com/patrykandpatryk/vico/sample/component/Marker.kt#L38) for an example of how markers can be created.
+
+```kotlin
+val labelBackgroundShape = MarkerCorneredShape(all = Corner.FullyRounded)
+
+val label = buildTextComponent {
+    color = Color.WHITE
+    padding = dimensionsOf(horizontalDp = 8f, verticalDp = 4f)
+    typeface = Typeface.MONOSPACE
+    background = ShapeComponent(shape = labelBackgroundShape)
+        .setShadow(
+            color = Color.BLACK.copyColor(alpha = 0.3f),
+            radius = SHADOW_RADIUS,
+            dy = SHADOW_DY,
+            applyElevationOverlay = true,
+        )
+}
+
+val indicator = OverlayingComponent(
+    outer = ShapeComponent(shape = pillShape, color = Color.BLACK.copyColor(alpha = 0.25f)),
+    innerPaddingAllDp = 10f,
+    inner = OverlayingComponent(
+        outer = ShapeComponent(shape = pillShape),
+        inner = ShapeComponent(shape = pillShape, color = Color.GRAY),
+        innerPaddingAllDp = 5f,
+    ),
+)
+
+val guideline = LineComponent(
+    color = guidelineColor,
+    thicknessDp = 2f,
+    shape = DashedShape(shape = pillShape, dashLengthDp = 8f, gapLengthDp = 4f)
+)
+
+return object : MarkerComponent(
+    label = label,
+    indicator = indicator,
+    guideline = guideline,
+) {
+    init {
+        indicatorSizeDp = INDICATOR_SIZE_DP
+    }
+
+    override fun getInsets(context: MeasureContext, outInsets: Insets) = with(context) {
+        outInsets.top = label.getHeight(context) + labelBackgroundShape.tickSizeDp.pixels +
+            SHADOW_RADIUS.pixels * SHADOW_RADIUS_TO_PX_MULTIPLIER - SHADOW_DY.pixels
+    }
+}
+```
+
+![](https://user-images.githubusercontent.com/14221573/163259179-4d95a9d5-3ec7-4e0d-aff7-64b5bd940a07.png)

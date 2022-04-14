@@ -1,4 +1,4 @@
-`Component` is a basic building block of nearly every part of Vico. It is used to draw content (e.g., a shape) in a given rectangle.
+`Component` is the basic building block for nearly every part of Vico. It is used to draw content (e.g., a shape) in a given rectangle.
 
 ## `ShapeComponent`
 

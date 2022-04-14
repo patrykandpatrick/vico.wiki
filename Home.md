@@ -1,3 +1,5 @@
+The wiki touches on more complex topics. We recommend you read [the README](https://github.com/patrykandpatryk/vico#readme) first.
+
 ## Core topics
 
 - [Chart types](../wiki/Chart-types)

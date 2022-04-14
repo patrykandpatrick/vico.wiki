@@ -1,3 +1,5 @@
+Chart types define how data is presented on a chart.
+
 ## Overview
 
 Vico offers three chart types:

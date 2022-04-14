@@ -1,6 +1,3 @@
-The wiki is currently under construction.
-
-# Table of contents
 1. [Chart types](../wiki/Chart-types)
 1. [Handling chart data](../wiki/Handling-chart-data)
 1. [Decorations & markers](../wiki/Decorations-&-markers)

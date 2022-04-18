@@ -71,7 +71,7 @@ buildTextComponent {
 }
 ```
 
-The `buildTextComponent` DSL is the quickest way to create a `TextComponent`, but you can also use [the `Builder` class](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.text/-text-component/-builder/?query=class%20Builder).
+The `textComponent` DSL is the quickest way to create a `TextComponent`, but you can also use [the `Builder` class](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.component.text/-text-component/-builder/?query=class%20Builder).
 
 ## `OverlayingComponent`
 

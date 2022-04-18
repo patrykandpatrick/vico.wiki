@@ -41,7 +41,7 @@ Some examples:
             color = Color.BLACK,
             shape = Shapes.roundedCornerShape(bottomLeftPercent = 100)
         ),
-        labelComponent = buildTextComponent {
+        labelComponent = textComponent {
         color = Color.WHITE
         background = ShapeComponent(
             shape = CorneredShape(
@@ -74,7 +74,7 @@ Below is an example of how a marker can be created. Also see [`getMarker` in the
 ```kotlin
 val labelBackgroundShape = MarkerCorneredShape(all = Corner.FullyRounded)
 
-val label = buildTextComponent {
+val label = textComponent {
     color = Color.WHITE
     padding = dimensionsOf(horizontalDp = 8f, verticalDp = 4f)
     typeface = Typeface.MONOSPACE

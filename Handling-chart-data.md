@@ -18,4 +18,6 @@ Vico includes two default `ChartModelProducer` implementations: [`ChartEntryMode
 
 Differences are animated by default (see [`DefaultDiffProcessor`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.entry.diff/-default-diff-processor/?query=class%20DefaultDiffProcessor%20:%20DiffProcessor%3CChartEntry%3E)).
 
+## Examples
+
 See [the README](https://github.com/patrykandpatryk/vico#readme) and [`ShowcaseViewModel` in the sample app](https://github.com/patrykandpatryk/vico/blob/master/sample/src/main/java/com/patrykandpatryk/vico/sample/viewmodel/ShowcaseViewModel.kt) for multiple examples.

@@ -31,4 +31,6 @@ You can set the type of a chart as follows:
     columnChart() + lineChart()
     ```
 
+## Examples
+
 See [the sample app](https://github.com/patrykandpatryk/vico/tree/master/sample) for multiple examples in both Jetpack Compose and the view system.

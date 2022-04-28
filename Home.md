@@ -3,6 +3,7 @@ The wiki touches on more complex topics. We recommend you read [the README](http
 ## Core topics
 
 - [Chart types](../wiki/Chart-types)
+- [Chart axes](../wiki/Chart-axes)
 - [Handling chart data](../wiki/Handling-chart-data)
 - [Decorations & markers](../wiki/Decorations-&-markers)
 

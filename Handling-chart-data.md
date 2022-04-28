@@ -2,7 +2,7 @@ Chart data in Vico is stored in [`ChartEntryModel`](https://vico.patrykandpatryk
 
 ## Static data
 
-For static data (that is, data that remains unchanged), create a `ChartEntryModel` instance. Helper functions are available, including [`entryModelOf`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.entry/entry-model-of?query=fun%20entryModelOf(vararg%20entries:%20Pair%3CNumber,%20Number%3E):%20ChartEntryModel). You can apply a `ChartEntryModel` to a chart as follows:
+For static data (that is, data that remains unchanged), create a `ChartEntryModel` instance (for simple charts) or a [`ComposedChartEntryModel`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart.composed/-composed-chart-entry-model/) instance (for composed charts). `ComposedChartEntryModel` extends `ChartEntryModel`. Factory functions are available, including [`entryModelOf`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.entry/entry-model-of?query=fun%20entryModelOf(vararg%20entries:%20Pair%3CNumber,%20Number%3E):%20ChartEntryModel) and [`composedChartEntryModelOf`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.entry.composed/-composed-chart-entry-model-producer/-companion/composed-chart-entry-model-of). You can apply a `ChartEntryModel` or `ComposedChartEntryModel` to a chart as follows:
 
 - In Jetpack Compose, use the `model` parameter of the `Chart` composable.
 - In the view system, use the `model` field of `BaseChartView` (which is extended by `ChartView` and `ComposedChartView`).

@@ -4,7 +4,7 @@ Chart types define how data is presented on a chart.
 
 Vico offers three chart types:
 
-- _Line charts_ display data as a continuous line.
+- _Line charts_ display data as a continuous line. It is possible to display multiple lines in a single line chart.
     
     ![image](https://user-images.githubusercontent.com/56888459/164005646-269bedc2-8ea6-49ee-a894-bf3508d6a41b.png)
 
@@ -12,7 +12,7 @@ Vico offers three chart types:
 
     ![image](https://user-images.githubusercontent.com/56888459/164005290-db23ad39-206a-425a-b277-8a7281d5316a.png)
 
-- _Composed charts_ comprise two or more charts. The charts can be of the same type or of different types.
+- _Composed charts_ comprise two or more charts. The charts can be of the same type or of different types. The charts in a composed chart can be independently scaled, which can be configured via the `targetVerticalAxisPosition` parameter of [`LineChart`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart.line/-line-chart/) and [`ColumnChart`](https://vico.patrykandpatryk.com/vico/core/com.patrykandpatryk.vico.core.chart.column/-column-chart/).
 
     ![Group 14](https://user-images.githubusercontent.com/56888459/164009105-e9fc68d5-94fd-4f68-b223-dee818a34a82.png)
 

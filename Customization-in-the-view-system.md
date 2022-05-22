@@ -84,14 +84,10 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 | Attribute | Description | Type |
 | --- | --- | --- |
-| `color` | The line color. | A color. |
-| `gradientTopColor` | The top color of the vertical background gradient. | A color. |
-| `gradientBottomColor` | The bottom color of the vertical background gradient. | A color. |
-| `pointSize` | The point size. | A dimension. |
+| `line1spec` | The style for lines whose index in the list of lines in a line chart is 3*k* (*k* ∈ *N*). | A [`LineSpec`](#linespec) attribute set. |
+| `line2spec` | The style for lines whose index in the list of lines in a line chart is 1 + 3*k* (*k* ∈ *N*). | A [`LineSpec`](#linespec) attribute set. |
+| `line3spec` | The style for lines whose index in the list of lines in a line chart is 2 + 3*k* (*k* ∈ *N*). | A [`LineSpec`](#linespec) attribute set. |
 | `spacing` | The point spacing. | A dimension. |
-| `lineThickness` | The thickness of the line. | A dimension. |
-| `pointStyle` | The style of points. | A [`ComponentStyle`](#componentstyle) attribute set. |
-| `cubicStrength` | The strength of the cubic bezier curve between each key point on the line. | A fraction. |
 
 ### `LineComponentStyle`
 
@@ -102,6 +98,18 @@ In the view system, charts can be customized via XML attributes. You can make mo
 | `shapeStyle` | The shape of the line. | A [`Shape`](#shape) attribute set. |
 | `strokeColor` | The stroke color. | A color. |
 | `strokeWidth` | The stroke width. | A dimension. |
+
+### `LineSpec`
+
+| Attribute | Description | Type |
+| --- | --- | --- |
+| `color` | The line color. | A color. |
+| `gradientTopColor` | The top color of the vertical background gradient. | A color. |
+| `gradientBottomColor` | The bottom color of the vertical background gradient. | A color. |
+| `pointSize` | The point size. | A dimension. |
+| `lineThickness` | The thickness of the line. | A dimension. |
+| `pointStyle` | The style of points. | A [`ComponentStyle`](#componentstyle) attribute set. |
+| `cubicStrength` | The strength of the cubic bezier curve between each key point on the line. | A fraction. |
 
 ### `Shape`
 

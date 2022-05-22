@@ -14,7 +14,7 @@ ProvideChartStyle(chartStyle = ChartStyle(...)) {
 ```
 
 Functions such as `lineChart` use the values provided via `ProvideChartStyle` as the defaults for their parameters.
-For example, the default value for the `lineThickness` parameter of `lineChart` is `currentChartStyle.lineChart.lineThickness`.
+For example, the default value for the `lines` parameter of `lineChart` is `currentChartStyle.lineChart.lines`.
 
 ## `m2ChartStyle` & `m3ChartStyle`
 

@@ -59,9 +59,9 @@ In the view system, charts can be customized via XML attributes. You can make mo
 
 | Attribute | Description | Type |
 | --- | --- | --- |
-| `column1Style` | The style for columns whose index in a segment is 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
-| `column2Style` | The style for columns whose index in a segment is 1 + 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
-| `column3Style` | The style for columns whose index in a segment is 2 + 3*k* (*k* ∈ *N*). | A [`Shape`](#shape) attribute set. |
+| `column1Style` | The style for columns whose index in a segment is 3*k* (*k* ∈ *N*). | A [`ComponentStyle`](#componentstyle) attribute set. |
+| `column2Style` | The style for columns whose index in a segment is 1 + 3*k* (*k* ∈ *N*). | A [`ComponentStyle`](#componentstyle) attribute set. |
+| `column3Style` | The style for columns whose index in a segment is 2 + 3*k* (*k* ∈ *N*). | A [`ComponentStyle`](#componentstyle) attribute set. |
 | `columnOuterSpacing` | The spacing between the columns contained in chart segments. | A dimension. |
 | `columnInnerSpacing` | The horizontal padding between the edges of chart segments and the columns they contain. | A dimension. |
 
